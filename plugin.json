@@ -1,9 +1,9 @@
 {
-    "Name": "Music Logger",
+    "Name": "Music Tracker",
     "Description": "Tracks music playback in Jellyfin",
     "Version": "1.0.0.0",
     "TargetAbi": "10.9.0.0",
-    "Owner": "Daddy",
+    "Owner": "Lachlan Schultz",
     "Category": "Notifications",
     "Guid": "a75844d2-ab80-421b-bfae-4b6b48c98ba0"
 }
